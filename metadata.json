@@ -1,0 +1,6 @@
+{
+  "name": "雪岭疾驰 Alpine Rush 3D",
+  "description": "第一人称 3D 滑雪竞速与自由探索游戏，支持晴空阳光与极光夜滑双场景切换、哈士奇雪橇/单板/双板三种载具以及投喂狗粮互动。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
